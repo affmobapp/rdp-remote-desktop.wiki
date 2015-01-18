@@ -2,6 +2,4 @@
 
 * "Reference Documentation":wiki/Reference-Documentation
 * "Multimedia Redirection":wiki/Multimedia-Redirection
-* "RemoteApp":wiki/RemoteApp
-* "RemoteFX":wiki/RemoteFX
-* "Plugins":wiki/Plugins
+* "USB / SD Card Redirection":wiki/card-Redirection
