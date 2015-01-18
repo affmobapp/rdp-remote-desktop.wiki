@@ -1,6 +1,5 @@
 **Welcome to the FreeRDP wiki!**
 
-* "Howto report a Bug":wiki/BugReporting
 * "Manuals":wiki/manuals
 * "Reference Documentation":wiki/Reference-Documentation
 * "Network Level Authentication":wiki/Network-Level-Authentication
