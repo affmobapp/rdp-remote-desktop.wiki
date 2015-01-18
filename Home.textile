@@ -1,7 +1,6 @@
 **Welcome to the FreeRDP wiki!**
 
 * "Reference Documentation":wiki/Reference-Documentation
-* "Network Level Authentication":wiki/Network-Level-Authentication
 * "Multimedia Redirection":wiki/Multimedia-Redirection
 * "RemoteApp":wiki/RemoteApp
 * "RemoteFX":wiki/RemoteFX
